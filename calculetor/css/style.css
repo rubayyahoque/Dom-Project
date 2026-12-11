@@ -1,0 +1,17 @@
+
+
+h3{
+    border: 1px ;
+    border-radius: 8px;
+    height: 40px;
+    width:100px;
+    padding:20px 25px;
+    color:#fff;
+    text-align:center;
+    background-color: cadetblue;
+
+}
+input,button{
+    background-color: rgb(228, 238, 235);
+    border-radius: 8px;
+}

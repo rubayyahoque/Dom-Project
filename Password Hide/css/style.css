@@ -1,0 +1,15 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    margin: 50px;
+}
+
+.box input[type="password"] {
+    outline: 0;
+    /* padding: 10px 20px; */
+}
